@@ -1,0 +1,21 @@
+TensorFlow Version: 2.20.0
+Dataset already exists.
+Preprocessing text...
+Text length after preprocessing: 1060997 characters
+Creating dataset...
+Unique characters: 29
+Building model...
+Model: "sequential"
++--------------------------------------------------------------------------+
+| Layer (type)                    | Output Shape           |       Param # |
+|---------------------------------+------------------------+---------------|
+| embedding (Embedding)           | ?                      |   0 (unbuilt) |
+|---------------------------------+------------------------+---------------|
+| lstm (LSTM)                     | ?                      |   0 (unbuilt) |
+|---------------------------------+------------------------+---------------|
+| dense (Dense)                   | ?                      |   0 (unbuilt) |
++--------------------------------------------------------------------------+
+ Total params: 0 (0.00 B)
+ Trainable params: 0 (0.00 B)
+ Non-trainable params: 0 (0.00 B)
+Starting training for 5 epochs...
